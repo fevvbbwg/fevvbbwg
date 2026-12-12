@@ -37,7 +37,7 @@ Java와 Spring Boot를 중심으로 API를 만들고, 관리자 웹과 모바일
 - **앱:** React Native CLI · JavaScript · Axios
 - **서버:** Java 17 · Spring Boot · Spring Data JPA
 - **저장:** MariaDB · H2
-- **AI:** OpenAI API 연동 설정 (GPT-4o-mini, 선택 기능)
+- **AI:** OpenAI API (GPT-4o-mini 설정, 선택 기능·생성 결과 미검증)
 - [GitHub 저장소](https://github.com/fevvbbwg/ScanCook) · [데모](https://fevvbbwg.github.io/ScanCook/)
 
 ## 🛠 Tech Stack
@@ -62,3 +62,4 @@ Java와 Spring Boot를 중심으로 API를 만들고, 관리자 웹과 모바일
 
 - [Portfolio](https://fevvbbwg.github.io/checkinclub-portfolio/)
 - [GitHub Repositories](https://github.com/fevvbbwg?tab=repositories)
+
