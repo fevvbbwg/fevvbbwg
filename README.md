@@ -15,50 +15,52 @@
 
 <br>
 
-## 👨‍💻 저를 소개합니다
+## 🙋‍♂️ About me
 
-안녕하세요. Java와 Spring Boot로 API를 만들고, 앱이나 관리자 화면에 연결하며 개발을 배워 온 이은재입니다.
+안녕하세요. 백엔드 개발을 공부하고 있는 이은재입니다.
 
-팀원과 함께 만든 CheckInClub에서는 관리자 웹과 서버를 연결했습니다. 혼자 만든 문서담에서는 AI가 답변할 때 어떤 문서를 참고했는지 확인할 수 있도록 출처를 연결했습니다. 기능을 만들고 나면 데이터가 어디서부터 어떻게 바뀌는지 한 번 더 살펴보려고 합니다.
+앱과 관리자 화면에 필요한 API를 만들면서, 데이터가 저장되고 화면에 보이기까지의 흐름을 배웠습니다. 기능이 예상대로 동작하지 않을 때는 어느 단계에서 문제가 생겼는지 확인하고 고쳐 나가려고 합니다.
 
 <br>
 
-## 📁 만들었던 프로젝트
+## 📌 Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://fevvbbwg.github.io/checkinclub-portfolio/"><img src="https://raw.githubusercontent.com/fevvbbwg/checkinclub-portfolio/main/screenshots/admin-dashboard.jpg" alt="CheckInClub 관리자 대시보드" width="100%"></a>
-
-<b>🎯 CheckInClub</b><br>
-목표를 세우고 체크인하며 실천을 이어가는 서비스<br><br>
-<sub>팀 프로젝트 · 관리자 웹과 서버 API 연동</sub><br><br>
-<a href="https://github.com/fevvbbwg/checkinclub-portfolio">코드 보기 ↗</a> &nbsp; <a href="https://fevvbbwg.github.io/checkinclub-portfolio/">서비스 소개 ↗</a>
-
+<td width="36%" align="center"><a href="https://fevvbbwg.github.io/checkinclub-portfolio/"><img src="https://raw.githubusercontent.com/fevvbbwg/checkinclub-portfolio/main/screenshots/admin-dashboard.jpg" width="200" alt="CheckInClub 관리자 화면"></a></td>
+<td valign="top">
+<b>🎯 CheckInClub</b> · 팀 프로젝트<br><br>
+목표를 세우고 체크인하며 실천을 이어가는 AI 코칭 서비스입니다.<br><br>
+관리자 웹과 서버 API를 연결하고 통계와 크루 피드 기능을 개선했습니다.<br><br>
+<sub>Java · Spring Boot · PostgreSQL · Next.js</sub><br><br>
+<a href="https://github.com/fevvbbwg/checkinclub-portfolio">코드</a> &nbsp; / &nbsp; <a href="https://fevvbbwg.github.io/checkinclub-portfolio/">화면과 서비스 소개</a>
 </td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/fevvbbwg/munsodam"><img src="https://raw.githubusercontent.com/fevvbbwg/munsodam/main/docs/media/answer-with-source.png" alt="문서담의 답변과 출처 확인 화면" width="100%"></a>
-
-<b>📄 문서담</b><br>
-등록한 문서에서 답변과 원문 근거를 찾는 AI 웹 앱<br><br>
-<sub>개인 프로젝트 · 문서 검색과 출처 연결</sub><br><br>
-<a href="https://github.com/fevvbbwg/munsodam">코드 보기 ↗</a>
-
+</tr>
+<tr>
+<td width="36%" align="center"><a href="https://github.com/fevvbbwg/munsodam"><img src="https://raw.githubusercontent.com/fevvbbwg/munsodam/main/docs/media/answer-with-source.png" width="200" alt="문서담 답변과 원문 출처 화면"></a></td>
+<td valign="top">
+<b>📚 문서담</b> · 개인 프로젝트<br><br>
+문서를 검색하고 답변의 근거를 확인하는 로컬 AI 웹 앱입니다.<br><br>
+검색된 문서 구간을 원문과 연결하고, 근거가 부족할 때 답변을 보류하도록 만들었습니다.<br><br>
+<sub>Python · FastAPI · React · PostgreSQL · Ollama</sub><br><br>
+<a href="https://github.com/fevvbbwg/munsodam">코드와 자세한 설명</a>
+</td>
+</tr>
+<tr>
+<td width="36%" align="center"><a href="https://fevvbbwg.github.io/ScanCook/"><img src="https://raw.githubusercontent.com/fevvbbwg/ScanCook/main/screenshots/compare.png" width="125" alt="ScanCook 요리 순서 비교 화면"></a></td>
+<td valign="top">
+<b>🍳 ScanCook</b> · 2인 팀 프로젝트<br><br>
+가지고 있는 재료로 요리 계획과 장보기 목록을 만드는 앱입니다.<br><br>
+조리 순서와 소비기한을 반영해 재료를 배정하고, 재고가 중복으로 쓰이지 않도록 계산했습니다.<br><br>
+<sub>Java · Spring Boot · MariaDB · React Native</sub><br><br>
+<a href="https://github.com/fevvbbwg/ScanCook">코드</a> &nbsp; / &nbsp; <a href="https://fevvbbwg.github.io/ScanCook/">데모</a>
 </td>
 </tr>
 </table>
 
-### 🍳 [ScanCook](https://github.com/fevvbbwg/ScanCook) · 2인 팀 프로젝트
-
-냉장고에 있는 재료를 바탕으로 요리 계획과 장보기 목록을 만드는 앱입니다. 같은 재료가 두 요리에 중복으로 배정되지 않도록 조리 순서와 소비기한을 고려해 재고를 계산했습니다.
-
-[코드 보기 ↗](https://github.com/fevvbbwg/ScanCook) &nbsp; · &nbsp; [데모 보기 ↗](https://fevvbbwg.github.io/ScanCook/)
-
 <br>
 
-## 🛠️ 이런 기술을 사용해 봤어요
+## 🛠️ Tech stack
 
 **Backend** &nbsp;
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -83,7 +85,7 @@
 
 <br>
 
-## 🏆 기억에 남는 경험
+## 🏆 Award
 
 **2025학년도 산학연협력 캡스톤디자인 경진대회 금상**  
 경민대학교 컴퓨터소프트웨어과 · 2025.12.10
