@@ -6,7 +6,7 @@
 
 **만들고, 고치고, 배운 것을 기록합니다.**
 
-앱과 웹의 기능이 데이터와 잘 이어지도록 만드는 일을 좋아합니다.
+Java·Spring Boot 백엔드 개발자로, 앱·웹 API와 데이터 흐름을 구현합니다.
 
 [![포트폴리오](https://img.shields.io/badge/PORTFOLIO-보러가기-CB7050?style=for-the-badge)](https://fevvbbwg.github.io/checkinclub-portfolio/)
 [![프로젝트](https://img.shields.io/badge/PROJECTS-둘러보기-315FA6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fevvbbwg?tab=repositories)
@@ -15,13 +15,11 @@
 
 <br>
 
-## 🙋‍♂️ 안녕하세요
+## 🧭 제가 개발할 때 중요하게 보는 것
 
-Java와 Spring Boot로 API를 만들고, 앱과 관리자 화면에 연결하는 경험을 쌓아 왔습니다.
+기능을 화면에 붙이는 데서 그치지 않고, 데이터가 API와 데이터베이스를 거쳐 사용자에게 전달되는 흐름과 예외 상황까지 확인합니다.
 
-ScanCook에서는 요리 계획에 맞춰 재고를 계산했고, CheckInClub에서는 운영자가 사용하는 관리자 화면을 서버와 연결했습니다. 혼자 개발한 문서담에서는 AI 답변을 원문과 연결해 근거를 확인할 수 있도록 만들었습니다.
-
-프로젝트를 하면서 기능이 화면에 보이는 것만큼 **데이터가 어떤 과정을 거쳐 만들어지는지** 확인하는 일이 중요하다는 걸 배웠습니다.
+재고 계산과 저장 연동은 ScanCook에서, 앱과 운영 화면의 API 연결은 CheckInClub에서, 답변 근거를 확인하는 흐름은 문서담에서 다뤘습니다.
 
 <br>
 
@@ -37,7 +35,7 @@ ScanCook에서는 요리 계획에 맞춰 재고를 계산했고, CheckInClub에
 
 `Java` `Spring Boot` `PostgreSQL` `Next.js`
 
-[프로젝트와 코드 보기 ↗](https://github.com/fevvbbwg/checkinclub-portfolio)　·　[서비스 소개 ↗](https://fevvbbwg.github.io/checkinclub-portfolio/)
+[프로젝트 소개 보기 ↗](https://github.com/fevvbbwg/checkinclub-portfolio)　·　[서비스 소개 ↗](https://fevvbbwg.github.io/checkinclub-portfolio/)
 
 ---
 
