@@ -1,13 +1,15 @@
+![이은재 백엔드 개발자 프로필 배너](./assets/desk-profile.png)
+
 <div align="center">
 
-# 반갑습니다, 이은재입니다 👋
+### 안녕하세요, 이은재입니다 👋
 
-**Backend Developer** &nbsp; · &nbsp; Java / Spring Boot
+**만들고, 고치고, 배운 것을 기록합니다.**
 
 앱과 웹의 기능이 데이터와 잘 이어지도록 만드는 일을 좋아합니다.
 
-[![포트폴리오](https://img.shields.io/badge/PORTFOLIO-보러가기-8C6BC1?style=for-the-badge)](https://fevvbbwg.github.io/checkinclub-portfolio/)
-[![프로젝트](https://img.shields.io/badge/PROJECTS-둘러보기-527FA5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fevvbbwg?tab=repositories)
+[![포트폴리오](https://img.shields.io/badge/PORTFOLIO-보러가기-CB7050?style=for-the-badge)](https://fevvbbwg.github.io/checkinclub-portfolio/)
+[![프로젝트](https://img.shields.io/badge/PROJECTS-둘러보기-315FA6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fevvbbwg?tab=repositories)
 
 </div>
 
