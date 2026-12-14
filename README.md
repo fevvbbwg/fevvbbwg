@@ -1,65 +1,77 @@
-# 👋 안녕하세요, 백엔드 개발자 이은재입니다
+![Eunjae Lee — Backend Developer](./assets/profile-banner.svg)
 
-> 사용자가 실제로 쓰는 흐름을 살피고, 앱과 서버가 자연스럽게 이어지도록 만드는 개발자입니다.
+### 안녕하세요, 백엔드 개발자 이은재입니다.
 
-Java와 Spring Boot를 중심으로 API를 만들고, 관리자 웹과 모바일 앱에 연결해 왔습니다. 개인 프로젝트에서는 로컬 AI 문서 검색을 만들고, 팀 프로젝트에서는 목표 코칭과 재고 관리처럼 서비스의 핵심 흐름을 구현하고 개선했습니다.
+Java와 Spring Boot로 API를 만들고, 앱과 관리자 화면에 연결하는 작업을 해왔습니다.  
+프로젝트를 하면서 화면이 잘 보이는 것만큼 **데이터가 언제 바뀌고 결과가 어떻게 전달되는지** 살펴보는 일이 중요하다는 걸 배웠습니다.
 
-- 🔭 **Focus:** API 개발, 앱·서버 연동, 데이터 처리
-- 🌱 **Interested in:** AI를 활용한 기능, 더 편리한 사용자 경험
+재고가 중복으로 쓰이지 않게 계산하거나, AI가 답변의 근거를 보여주도록 만드는 일을 해봤습니다. 만들면서 부딪힌 문제와 해결 과정을 이곳에 남기고 있습니다.
 
-## 🚀 Key Projects
+[![Portfolio](https://img.shields.io/badge/Portfolio-보러%20가기-315C78?style=for-the-badge)](https://fevvbbwg.github.io/checkinclub-portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-프로젝트%20모아보기-283747?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fevvbbwg?tab=repositories)
 
-### 🏅 CheckInClub — 팀 프로젝트
-목표를 AI 실행 코스로 나누고, 체크인 기록을 바탕으로 코칭하는 앱과 운영 도구입니다.
+<br>
 
-- AI 코스 생성 요청이 시간 초과로 끊기던 문제와 오늘 할 일 ID 누락을 수정했습니다.
-- 관리자 웹과 API를 연결하고 통계·크루 피드 API를 개선했습니다.
-- **사용자 앱:** Expo · React Native · TypeScript
-- **서버:** Java 21 · Spring Boot · Spring Security · Spring Data JPA · PostgreSQL
-- **관리자 웹:** Next.js · React · TypeScript · Tailwind CSS · SSE
-- **AI 기능:** 실행 코스 생성 · AI 코치 (GPT · Llama · Ollama 대체 경로)
-- [포트폴리오와 코드 보기](https://github.com/fevvbbwg/checkinclub-portfolio) · [서비스 소개](https://fevvbbwg.github.io/checkinclub-portfolio/)
+## Selected Projects
 
-### 📄 문서담 — 1인 개발
-승인된 사내 문서를 검색하고, 답변의 근거와 원문을 확인하는 로컬 AI 웹 앱입니다.
+### 01 &nbsp; CheckInClub
+**목표를 작게 나누고 매일의 실천을 돕는 AI 코칭 서비스** · 팀 프로젝트
 
-- 문서 추출·검색, 답변 근거 연결 기능을 구현했습니다.
-- **웹:** React 18 · TypeScript · Vite
-- **API:** Python 3.12 · FastAPI
-- **저장:** SQLite · PostgreSQL · pgvector
-- **AI:** Ollama · Qwen3 · EmbeddingGemma
-- [GitHub 저장소](https://github.com/fevvbbwg/munsodam)
+사용자 앱, 서버, 관리자 웹이 연결된 서비스입니다. 관리자 화면을 API와 연결하고, 통계와 크루 피드 API를 개선했습니다. AI 코스 생성 요청이 시간 초과로 끊기던 문제와 오늘 할 일 ID가 누락되는 문제도 수정했습니다.
 
-### 🍳 ScanCook — 2인 팀 프로젝트
-요리 순서에 따라 재고와 장보기 목록이 어떻게 달라지는지 비교하는 앱입니다.
+`Java 21` `Spring Boot` `PostgreSQL` `React Native` `Next.js`
 
-- 소비기한과 조리 순서를 반영하는 재고 계산·저장 기능을 맡았습니다.
-- **앱:** React Native CLI · JavaScript · Axios
-- **서버:** Java 17 · Spring Boot · Spring Data JPA
-- **저장:** MariaDB · H2
-- **AI:** OpenAI API (GPT-4o-mini 설정, 선택 기능·생성 결과 미검증)
-- [GitHub 저장소](https://github.com/fevvbbwg/ScanCook) · [데모](https://fevvbbwg.github.io/ScanCook/)
+[프로젝트와 코드 보기 →](https://github.com/fevvbbwg/checkinclub-portfolio) &nbsp; · &nbsp; [서비스 소개 →](https://fevvbbwg.github.io/checkinclub-portfolio/)
 
-## 🛠 Tech Stack
+---
 
-**Languages**　![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+### 02 &nbsp; 문서담
+**문서를 검색하고 답변의 근거를 확인하는 로컬 AI 웹 앱** · 1인 개발
 
-**Backend**　![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+문서를 등록하고 질문하면 관련 내용을 찾아 답변과 원문 출처를 함께 보여줍니다. 답변이 어떤 문서에서 나왔는지 확인할 수 있도록 검색된 구간을 원문과 연결했고, 근거가 부족하면 답변을 보류하도록 만들었습니다.
 
-**App & Web**　![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+`Python` `FastAPI` `React` `PostgreSQL` `pgvector` `Ollama`
 
-**Data**　![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square)
+[GitHub 저장소 보기 →](https://github.com/fevvbbwg/munsodam)
 
-**AI & Tools**　![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+---
 
-## 🏆 Award
+### 03 &nbsp; ScanCook
+**가지고 있는 재료로 요리 계획과 장보기 목록을 만드는 앱** · 2인 팀 프로젝트
 
-**2025학년도 산학연협력 캡스톤디자인 경진대회 금상** · 경민대학교 컴퓨터소프트웨어과 · 2025.12.10
+두 끼의 요리를 비교할 때 같은 재료가 중복으로 배정되지 않도록 재고 계산과 저장 연동을 맡았습니다. 조리 날짜와 소비기한을 고려해 재료를 배정하고, 저장 직전에 최신 재고를 다시 확인하는 흐름을 구현했습니다.
 
-[상장 사진 보기](https://fevvbbwg.github.io/checkinclub-portfolio/screenshots/capstone-award.jpg)
+`Java 17` `Spring Boot` `MariaDB` `H2` `React Native` `JavaScript`
 
-## 📫 Links
+[GitHub 저장소 보기 →](https://github.com/fevvbbwg/ScanCook) &nbsp; · &nbsp; [데모 보기 →](https://fevvbbwg.github.io/ScanCook/)
 
-- [Portfolio](https://fevvbbwg.github.io/checkinclub-portfolio/)
-- [GitHub Repositories](https://github.com/fevvbbwg?tab=repositories)
+<br>
 
+## 기술과 도구
+
+**Backend**<br>
+![Java](https://img.shields.io/badge/Java-315C78?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-315C78?style=flat-square&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-315C78?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-315C78?style=flat-square&logo=fastapi&logoColor=white)
+
+**Data**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-47677D?style=flat-square&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-47677D?style=flat-square&logo=mariadb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-47677D?style=flat-square&logo=sqlite&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-47677D?style=flat-square)
+
+**App & Web · Tools**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-52736E?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-52736E?style=flat-square&logo=javascript&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-52736E?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-52736E?style=flat-square&logo=nextdotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-52736E?style=flat-square&logo=git&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-52736E?style=flat-square&logo=ollama&logoColor=white)
+
+<br>
+
+## 수상
+
+🏅 **2025학년도 산학연협력 캡스톤디자인 경진대회 금상**  
+경민대학교 컴퓨터소프트웨어과 · 2025.12.10 &nbsp; [상장 보기 ↗](https://fevvbbwg.github.io/checkinclub-portfolio/screenshots/capstone-award.jpg)
