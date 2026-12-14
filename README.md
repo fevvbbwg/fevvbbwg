@@ -1,24 +1,22 @@
-![Eunjae Lee — Backend Developer](./assets/profile-banner-color.svg)
+# 안녕하세요, 이은재입니다 👋
 
-### 안녕하세요, 백엔드 개발자 이은재입니다 👋
+**백엔드 개발자** · Java / Spring Boot
 
-Java와 Spring Boot로 API를 만들고, 앱과 관리자 화면에 연결하는 작업을 해왔습니다.  
-프로젝트를 하면서 화면이 잘 보이는 것만큼 **데이터가 언제 바뀌고 결과가 어떻게 전달되는지** 살펴보는 일이 중요하다는 걸 배웠습니다.
+앱과 관리자 화면에서 쓸 API를 만들고, 데이터가 제대로 연결되는지 확인하는 일을 해왔습니다.
 
-재고가 중복으로 쓰이지 않게 계산하거나, AI가 답변의 근거를 보여주도록 만드는 일을 해봤습니다. 만들면서 부딪힌 문제와 해결 과정을 이곳에 남기고 있습니다.
+ScanCook에서는 요리 두 개가 같은 재료를 중복으로 쓰지 않도록 재고를 계산했고, 문서담에서는 AI 답변의 출처를 원문과 연결했습니다. 프로젝트를 하며 고민했던 내용과 코드를 여기에 정리하고 있습니다.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-보러%20가기-7164C0?style=for-the-badge)](https://fevvbbwg.github.io/checkinclub-portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-프로젝트%20모아보기-425982?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fevvbbwg?tab=repositories)
 
 <br>
 
-## 🧩 &nbsp; 만들었던 것들
-
-혼자 고민하며 만든 것과 팀원과 함께 완성한 프로젝트를 소개합니다.
+## 프로젝트
 
 ### 🎯 &nbsp; CheckInClub
 
-![CheckInClub 프로젝트 배너](./assets/checkinclub-card.svg)
+<img src="https://raw.githubusercontent.com/fevvbbwg/checkinclub-portfolio/main/screenshots/admin-dashboard.jpg" alt="CheckInClub 관리자 대시보드 화면" width="560" />
+
 **목표를 작게 나누고 매일의 실천을 돕는 AI 코칭 서비스** · 팀 프로젝트
 
 사용자 앱, 서버, 관리자 웹이 연결된 서비스입니다. 관리자 화면을 API와 연결하고, 통계와 크루 피드 API를 개선했습니다. AI 코스 생성 요청이 시간 초과로 끊기던 문제와 오늘 할 일 ID가 누락되는 문제도 수정했습니다.
@@ -31,7 +29,6 @@ Java와 Spring Boot로 API를 만들고, 앱과 관리자 화면에 연결하는
 
 ### 📚 &nbsp; 문서담
 
-![문서담 프로젝트 배너](./assets/munsodam-card.svg)
 **문서를 검색하고 답변의 근거를 확인하는 로컬 AI 웹 앱** · 1인 개발
 
 문서를 등록하고 질문하면 관련 내용을 찾아 답변과 원문 출처를 함께 보여줍니다. 답변이 어떤 문서에서 나왔는지 확인할 수 있도록 검색된 구간을 원문과 연결했고, 근거가 부족하면 답변을 보류하도록 만들었습니다.
@@ -44,7 +41,6 @@ Java와 Spring Boot로 API를 만들고, 앱과 관리자 화면에 연결하는
 
 ### 🍳 &nbsp; ScanCook
 
-![ScanCook 프로젝트 배너](./assets/scancook-card.svg)
 **가지고 있는 재료로 요리 계획과 장보기 목록을 만드는 앱** · 2인 팀 프로젝트
 
 두 끼의 요리를 비교할 때 같은 재료가 중복으로 배정되지 않도록 재고 계산과 저장 연동을 맡았습니다. 조리 날짜와 소비기한을 고려해 재료를 배정하고, 저장 직전에 최신 재고를 다시 확인하는 흐름을 구현했습니다.
