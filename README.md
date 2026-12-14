@@ -31,7 +31,7 @@ ScanCook에서는 요리 계획에 맞춰 재고를 계산했고, CheckInClub에
 
 **목표를 세우고 매일 실천할 수 있도록 돕는 AI 코칭 서비스** · 팀 프로젝트
 
-<a href="https://fevvbbwg.github.io/checkinclub-portfolio/"><img src="https://raw.githubusercontent.com/fevvbbwg/checkinclub-portfolio/main/screenshots/admin-dashboard.jpg" width="560" alt="CheckInClub 관리자 대시보드"></a>
+<a href="https://fevvbbwg.github.io/checkinclub-portfolio/"><img src="https://raw.githubusercontent.com/fevvbbwg/checkinclub-portfolio/main/screenshots/app-home.png" width="190" alt="CheckInClub 사용자 앱 홈 화면"></a> &nbsp; <a href="https://fevvbbwg.github.io/checkinclub-portfolio/"><img src="https://raw.githubusercontent.com/fevvbbwg/checkinclub-portfolio/main/screenshots/app-goal.png" width="190" alt="CheckInClub 사용자 앱 목표 설정 화면"></a>
 
 관리자 웹과 서버 API를 연결하며 신고, 회원 요청, 통계 등 운영에 필요한 화면을 만들었습니다. 통계와 크루 피드 API를 개선하고 AI 코스 생성 요청의 시간 초과 문제도 살펴봤습니다.
 
