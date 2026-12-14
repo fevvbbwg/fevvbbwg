@@ -1,4 +1,4 @@
-![Eunjae Lee — Backend Developer](./assets/profile-banner.svg)
+![Eunjae Lee — Backend Developer](./assets/profile-banner-color.svg)
 
 ### 안녕하세요, 백엔드 개발자 이은재입니다 👋
 
