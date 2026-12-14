@@ -1,4 +1,4 @@
-![이은재 백엔드 개발자 프로필 배너](./assets/desk-profile.png)
+![이은재 백엔드 개발자 프로필 배너](./assets/desk-profile-ko.png)
 
 <div align="center">
 
